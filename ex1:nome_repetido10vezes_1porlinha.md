@@ -16,5 +16,4 @@ printf("\n");
 for(cont=0;cont<=9;cont++){
     printf("%s \n", nome);
 }
-
 }
